@@ -13,8 +13,10 @@ DELETE		/api/employee/{id}	delete an existing employee
 
 **Development process:**
 
-1.Update db config in application.properties file
-2.Create Employee Entity
-3.Create DAO interface
-4.Create DAO implementation
-5.Create rest Controller to use DAO
+Update db config in application.properties file
+Create Employee Entity
+Crete Service interface
+Create Service implementation
+Create DAO interface
+Create DAO implementation
+Create Rest Controller to use service
