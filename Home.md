@@ -20,3 +20,23 @@ DELETE		/api/employee/{id}	delete an existing employee
 5. Create DAO interface
 6. Create DAO implementation
 7. Create Rest Controller to use service
+
+**h2-console URL**
+
+http://localhost:8000/h2-console
+
+**How to send Post Request using Postman**
+
+1. Select method type POST
+2. enter URL : http://localhost:8080/api/employees
+3. Select Body
+4. Select Raw and JSON(Application/Json)
+5. Enter below JSON
+{
+    "firstName": "Manish",
+    "lastName": "Jain@luv2code.com",
+    "email": "Jain"
+}
+
+
+
