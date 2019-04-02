@@ -32,10 +32,15 @@ http://localhost:8000/h2-console
 3. Select Body
 4. Select Raw and JSON(Application/Json)
 5. Enter below JSON
+
 {
+
     "firstName": "Manish",
+
     "lastName": "Jain@luv2code.com",
+
     "email": "Jain"
+
 }
 
 
