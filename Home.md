@@ -17,9 +17,25 @@
 6. Create DAO implementation
 7. Create Rest Controller to use service
 
+## Spring Boot Starter
+* spring-boot-starter-data-jpa
+* spring-boot-starter-web
+* spring-boot-devtools
+* h2
+
 **h2-console URL**
 
 http://localhost:8000/h2-console
+
+
+## Auto Data Source Configuration
+
+* Based on configs, spring boot automatically create the beans:
+  DataSource, EntityManager, ...
+* You can inject these into your app, example DAO class
+* EntityManager is from Java Persistance API (JPA)
+
+
 
 **How to send Post Request using Postman**
 
