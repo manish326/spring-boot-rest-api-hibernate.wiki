@@ -46,6 +46,10 @@ http://localhost:8000/h2-console
 * spring.datasource.username=sa
 * spring.datasource.password=
 
+## Spring Boot Common application-properties
+
+https://docs.spring.io/spring-boot/docs/current/reference/html/common-application-properties.html
+
 **How to send Post Request using Postman**
 
 1. Select method type POST
