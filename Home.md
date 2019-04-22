@@ -35,7 +35,16 @@ http://localhost:8000/h2-console
 * You can inject these into your app, example DAO class
 * EntityManager is from Java Persistance API (JPA)
 
+* In Spring Boot, Hibernate is the default implementation of JPA
+* EntityManager is similar to Hibernate SessionFectory
+* EntityManager can serve as a wrapper for Hibernate Session object.
+* We can inject the EntityManager into our DAO.
 
+## JDBC Connection in Application.properties
+
+* spring.datasource.url=jdbc:h2:~/employeedb
+* spring.datasource.username=sa
+* spring.datasource.password=
 
 **How to send Post Request using Postman**
 
